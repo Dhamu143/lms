@@ -6,6 +6,8 @@ with open("requirements.txt") as f:
 # get version from __version__ variable in lms/__init__.py
 from lms import __version__ as version
 
+import utils.transport
+import utils.session
 setup(
 	name="lms",
 	version=version,
